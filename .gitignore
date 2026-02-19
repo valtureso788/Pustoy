@@ -1,0 +1,19 @@
+# Python / virtual environment
+.venv/
+env/
+venv/
+*.py[cod]
+__pycache__/
+
+# Environment files
+.env
+.env.*
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
