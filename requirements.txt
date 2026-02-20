@@ -1,5 +1,3 @@
 # Python dependencies for this project.
-# Add your packages here, one per line. Example:
-# numpy
-# pandas
+# Модуль 1: Основы работы с компьютерными системами
 
